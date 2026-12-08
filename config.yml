@@ -1,0 +1,101 @@
+baseURL: "https://benjmaurel.github.io/"
+title: Benjamin Maurel
+theme: PaperMod
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 20
+
+taxonomies:
+    tag: tags
+
+menu:
+    main:
+        - name: Research
+          url: papers/
+          weight: 1
+        - name: Talks
+          url: talks/
+          weight: 2
+        - name: Teaching
+          url: teaching/
+          weight: 3
+        - name: CV
+          url: cv.pdf
+          weight: 4
+
+params:
+    description: "Benjamin Maurel — PhD candidate at HeKA (Inria, Inserm, Université Paris Cité). Research on structured neural differential equations, continuous-time causal inference, and off-policy evaluation in dynamical systems."
+    author: Benjamin Maurel
+    DateFormat: January 2006
+    defaultTheme: light
+    hideFooter: false
+    disableThemeToggle: true
+    ShowShareButtons: false
+    ShowReadingTime: false
+    disableSpecial1stPost: true
+    disableAnchoredHeadings: true
+    ShowPostNavLinks: false
+    ShowBreadCrumbs: false
+    ShowCodeCopyButtons: true
+    ShowAllPagesInArchive: false
+    MainSections: [papers]
+    ShowToc: false
+    disableScrollToTop: true
+    TocOpen: false
+    ShowWordCount: false
+    UseHugoToc: true
+    comments: false
+    math: true
+    profileMode:
+          enabled: true
+          title: Benjamin Maurel
+          subtitle: "I am a PhD candidate at **HeKA** (Inria, Inserm, Université Paris Cité), advised by Moreno Ursino and Jean-Baptiste Woillard, after applied mathematics training at ENSAE Paris and the ENS Paris-Saclay MVA master.<br><br>My research asks when a model learned from observational data can be trusted for an intervention it has never seen—combining structured neural differential equations, continuous-time causal inference, and semiparametric efficiency bounds, using drug dosing as a demanding scientific testbed."
+          imageUrl: picture.jpg
+          imageWidth: 165
+          imageHeight: 165
+          buttons:
+            - name: Research
+              url: papers/
+            - name: Talks
+              url: talks/
+            - name: Teaching
+              url: teaching/
+            - name: CV
+              url: cv.pdf
+
+    socialIcons:
+        - name: CV
+          url: cv.pdf
+        - name: Email
+          url: mailto:bmaurel.pro@gmail.com
+        - name: GitHub
+          url: https://github.com/BenJMaurel
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/benjamin-maurel-420625197/
+        - name: Location
+          url: location/
+
+    assets:
+        disableScrollBarStyle: true
+    cover:
+        hiddenInList: true
+        hiddenInSingle: true
+    label:
+      text: Benjamin Maurel
+      icon: favicon.ico
+      iconHeight: 18
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+    highlight:
+        guessSyntax: true
+        noClasses: false
+        style: xcode
+    tableOfContents:
+        endLevel: 2
+        ordered: false
+        startLevel: 2
