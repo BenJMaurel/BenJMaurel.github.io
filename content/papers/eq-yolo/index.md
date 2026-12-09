@@ -1,7 +1,7 @@
 ---
 title: "Roto-Translation Equivariant YOLO for Aerial Images"
 date: 2023-12-15
-weight: 5
+weight: 4
 tags: ["geometric deep learning", "equivariant CNNs", "object detection", "aerial imagery"]
 author: ["Benjamin Maurel", "Samy Blusseau", "Santiago Velasco-Forero", "T. Petrisor"]
 description: "Published at NeurIPS 2023 Workshop on Symmetry and Geometry in Neural Representations (NeurReps), Extended Abstract Track."
