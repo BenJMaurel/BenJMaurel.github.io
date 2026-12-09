@@ -6,6 +6,9 @@
 {{- else }}
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
 
 {{- /* Build page title, allowing for 404 page */ -}}
 <title>
@@ -13,6 +16,8 @@
     404: Page not found | {{ .Site.Title }}
   {{- else if and (not .IsHome) .Title -}}
     {{ .Title }} | {{ .Site.Title }}
+  {{- else if site.Params.homeTitle -}}
+    {{ site.Params.homeTitle }}
   {{- else -}}
     {{ .Site.Title }}
   {{- end -}}

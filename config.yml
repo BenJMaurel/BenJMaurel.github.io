@@ -26,8 +26,37 @@ menu:
           weight: 4
 
 params:
+    homeTitle: "Benjamin Maurel — Machine Learning & Applied Mathematics (HeKA, Inria / Inserm)"
     description: "Benjamin Maurel — PhD candidate at HeKA (Inria, Inserm, Université Paris Cité). Research on structured neural differential equations, continuous-time causal inference, and off-policy evaluation in dynamical systems."
     author: Benjamin Maurel
+    keywords:
+      - Benjamin Maurel
+      - Inria
+      - Inserm
+      - HeKA
+      - Université Paris Cité
+      - ENSAE Paris
+      - ENS Paris-Saclay MVA
+      - Machine Learning
+      - Neural ODE
+      - Neural CDE
+      - Causal Inference
+      - Off-Policy Evaluation
+      - Pharmacometrics
+    images:
+      - picture.jpg
+    # Paste your Google Search Console verification token here once generated:
+    # googleSiteVerification: ""
+    schema:
+      publisherType: Person
+      sameAs:
+        - "https://github.com/BenJMaurel"
+        - "https://www.linkedin.com/in/benjamin-maurel-420625197/"
+        - "https://arxiv.org/abs/2602.03215"
+        - "https://hal.science/hal-04300007"
+        # Add once created:
+        # - "https://orcid.org/0009-...."
+        # - "https://scholar.google.com/citations?user=...."
     DateFormat: January 2006
     defaultTheme: light
     hideFooter: false
